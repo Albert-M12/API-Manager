@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create tauri-app@latest . -- --manager npm --template react-ts --yes)",
+      "Bash(npm create tauri-app@latest api-key-manager --manager npm --template react-ts --yes)",
+      "Bash(npm install --save-dev @tauri-apps/cli @tauri-apps/plugin-sql @tauri-apps/plugin-shell)",
+      "Bash(npx tauri init --app-name \"API Key Manager\" --window-title \"API Key Manager\" --dist-dir ../dist --dev-url http://localhost:5173)",
+      "Bash(npx tauri init --app-name \"API Key Manager\" --window-title \"API Key Manager\" --frontend-dist ../dist --dev-url http://localhost:5173 --ci)",
+      "Bash(npx tauri init --help)",
+      "Bash(npx tauri init --app-name \"API Key Manager\" --window-title \"API Key Manager\" --frontend-dist dist --dev-url http://localhost:5173 --ci)",
+      "Bash(npx tauri init -d /Users/mengdatou/Desktop/Sonnet/API_Manager --app-name \"API Key Manager\" --window-title \"API Key Manager\" --frontend-dist dist --dev-url http://localhost:5173 --ci)",
+      "Bash(npm install @tauri-apps/api zustand clsx tailwind-merge)",
+      "Bash(npm install -D tailwindcss postcss autoprefixer)",
+      "Bash(npx tailwindcss init -p)"
+    ]
+  }
+}
